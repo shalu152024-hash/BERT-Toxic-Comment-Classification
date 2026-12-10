@@ -1,0 +1,2876 @@
+Using device: cuda
+Parsing dataset files...
+Total comments after correct merge: 94,075
+Duplicates: 0
+Class balance:
+attack
+0    86582
+1     7493
+Name: count, dtype: int64
+Toxic: 7.96%
+
+Train: 56,331 | Val: 18,810 | Test: 18,934
+
+Training class distribution:
+attack
+0    51881
+1     4450
+Name: count, dtype: int64
+Toxic: 7.9%
+
+Loading BERT tokenizer...
+Tokenizing train set...
+Tokenizing validation set...
+Tokenizing test set...
+
+Training set balanced → using CrossEntropyLoss with label_smoothing=0.1
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at bert-base-uncased and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Trainable params: 14,767,874 / 109,483,778 (13.5%)
+
+==================================================
+Epoch 1 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:05
+  Batch    80 of 1,761. Elapsed: 0:00:09
+  Batch   120 of 1,761. Elapsed: 0:00:12
+  Batch   160 of 1,761. Elapsed: 0:00:16
+  Batch   200 of 1,761. Elapsed: 0:00:19
+  Batch   240 of 1,761. Elapsed: 0:00:23
+  Batch   280 of 1,761. Elapsed: 0:00:27
+  Batch   320 of 1,761. Elapsed: 0:00:30
+  Batch   360 of 1,761. Elapsed: 0:00:34
+  Batch   400 of 1,761. Elapsed: 0:00:37
+  Batch   440 of 1,761. Elapsed: 0:00:41
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:48
+  Batch   560 of 1,761. Elapsed: 0:00:52
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:59
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:10
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.3900 | Acc: 0.8918 | F1: 0.1626
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2733 | Acc: 0.9595 | F1: 0.7375
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_1.pt
+  ✔ Best model saved (val loss 0.2733)
+
+==================================================
+Epoch 2 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:12
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:52
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:21
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:39
+  Train Loss: 0.2751 | Acc: 0.9575 | F1: 0.6851
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2458 | Acc: 0.9738 | F1: 0.8479
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_2.pt
+  ✔ Best model saved (val loss 0.2458)
+
+==================================================
+Epoch 3 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:32
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:50
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:01
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:08
+  Batch   800 of 1,761. Elapsed: 0:01:12
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:19
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:30
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:41
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:48
+  Batch 1,240 of 1,761. Elapsed: 0:01:52
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:01:59
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:10
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:21
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:39
+  Train Loss: 0.2574 | Acc: 0.9682 | F1: 0.7775
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2337 | Acc: 0.9810 | F1: 0.8877
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_3.pt
+  ✔ Best model saved (val loss 0.2337)
+
+==================================================
+Epoch 4 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:32
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:39
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:50
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:01
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:08
+  Batch   800 of 1,761. Elapsed: 0:01:12
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:19
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:30
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:37
+  Batch 1,120 of 1,761. Elapsed: 0:01:41
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:48
+  Batch 1,240 of 1,761. Elapsed: 0:01:52
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:01:59
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:10
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:21
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:39
+  Train Loss: 0.2486 | Acc: 0.9733 | F1: 0.8159
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2295 | Acc: 0.9844 | F1: 0.9067
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_4.pt
+  ✔ Best model saved (val loss 0.2295)
+
+==================================================
+Epoch 5 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2443 | Acc: 0.9753 | F1: 0.8325
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2280 | Acc: 0.9843 | F1: 0.9071
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_5.pt
+  ✔ Best model saved (val loss 0.2280)
+
+==================================================
+Epoch 6 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2405 | Acc: 0.9773 | F1: 0.8471
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2393 | Acc: 0.9800 | F1: 0.8863
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_6.pt
+  No improvement (1/50)
+
+==================================================
+Epoch 7 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:12
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:52
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2393 | Acc: 0.9780 | F1: 0.8519
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2317 | Acc: 0.9839 | F1: 0.9063
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_7.pt
+  No improvement (2/50)
+
+==================================================
+Epoch 8 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2385 | Acc: 0.9777 | F1: 0.8502
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2310 | Acc: 0.9849 | F1: 0.9115
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_8.pt
+  No improvement (3/50)
+
+==================================================
+Epoch 9 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2359 | Acc: 0.9792 | F1: 0.8605
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2326 | Acc: 0.9839 | F1: 0.9063
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_9.pt
+  No improvement (4/50)
+
+==================================================
+Epoch 10 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2344 | Acc: 0.9797 | F1: 0.8642
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2281 | Acc: 0.9859 | F1: 0.9167
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_10.pt
+  No improvement (5/50)
+
+==================================================
+Epoch 11 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2339 | Acc: 0.9804 | F1: 0.8694
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2402 | Acc: 0.9796 | F1: 0.8854
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_11.pt
+  No improvement (6/50)
+
+==================================================
+Epoch 12 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:28
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:08
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2326 | Acc: 0.9813 | F1: 0.8760
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2285 | Acc: 0.9852 | F1: 0.9133
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_12.pt
+  No improvement (7/50)
+
+==================================================
+Epoch 13 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:12
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:52
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:21
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2324 | Acc: 0.9809 | F1: 0.8731
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2314 | Acc: 0.9853 | F1: 0.9142
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_13.pt
+  No improvement (8/50)
+
+==================================================
+Epoch 14 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2320 | Acc: 0.9813 | F1: 0.8758
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2272 | Acc: 0.9869 | F1: 0.9223
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_14.pt
+  ✔ Best model saved (val loss 0.2272)
+
+==================================================
+Epoch 15 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2304 | Acc: 0.9823 | F1: 0.8830
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2325 | Acc: 0.9833 | F1: 0.9041
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_15.pt
+  No improvement (1/50)
+
+==================================================
+Epoch 16 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:26
+  Batch   320 of 1,761. Elapsed: 0:00:30
+  Batch   360 of 1,761. Elapsed: 0:00:34
+  Batch   400 of 1,761. Elapsed: 0:00:37
+  Batch   440 of 1,761. Elapsed: 0:00:41
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:48
+  Batch   560 of 1,761. Elapsed: 0:00:52
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:59
+  Batch   680 of 1,761. Elapsed: 0:01:03
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:10
+  Batch   800 of 1,761. Elapsed: 0:01:14
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:21
+  Batch   920 of 1,761. Elapsed: 0:01:25
+  Batch   960 of 1,761. Elapsed: 0:01:28
+  Batch 1,000 of 1,761. Elapsed: 0:01:32
+  Batch 1,040 of 1,761. Elapsed: 0:01:36
+  Batch 1,080 of 1,761. Elapsed: 0:01:39
+  Batch 1,120 of 1,761. Elapsed: 0:01:43
+  Batch 1,160 of 1,761. Elapsed: 0:01:47
+  Batch 1,200 of 1,761. Elapsed: 0:01:50
+  Batch 1,240 of 1,761. Elapsed: 0:01:54
+  Batch 1,280 of 1,761. Elapsed: 0:01:58
+  Batch 1,320 of 1,761. Elapsed: 0:02:01
+  Batch 1,360 of 1,761. Elapsed: 0:02:05
+  Batch 1,400 of 1,761. Elapsed: 0:02:08
+  Batch 1,440 of 1,761. Elapsed: 0:02:12
+  Batch 1,480 of 1,761. Elapsed: 0:02:16
+  Batch 1,520 of 1,761. Elapsed: 0:02:19
+  Batch 1,560 of 1,761. Elapsed: 0:02:23
+  Batch 1,600 of 1,761. Elapsed: 0:02:27
+  Batch 1,640 of 1,761. Elapsed: 0:02:30
+  Batch 1,680 of 1,761. Elapsed: 0:02:34
+  Batch 1,720 of 1,761. Elapsed: 0:02:38
+  Batch 1,760 of 1,761. Elapsed: 0:02:41
+  Train Loss: 0.2300 | Acc: 0.9827 | F1: 0.8853
+  Epoch time: 0:02:41
+
+  Running validation...
+  Val   Loss: 0.2268 | Acc: 0.9868 | F1: 0.9221
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_16.pt
+  ✔ Best model saved (val loss 0.2268)
+
+==================================================
+Epoch 17 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:08
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:19
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2290 | Acc: 0.9831 | F1: 0.8882
+  Epoch time: 0:02:41
+
+  Running validation...
+  Val   Loss: 0.2296 | Acc: 0.9854 | F1: 0.9150
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_17.pt
+  No improvement (1/50)
+
+==================================================
+Epoch 18 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2288 | Acc: 0.9829 | F1: 0.8876
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2240 | Acc: 0.9875 | F1: 0.9254
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_18.pt
+  ✔ Best model saved (val loss 0.2240)
+
+==================================================
+Epoch 19 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2280 | Acc: 0.9837 | F1: 0.8918
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2258 | Acc: 0.9867 | F1: 0.9217
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_19.pt
+  No improvement (1/50)
+
+==================================================
+Epoch 20 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:26
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:08
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2278 | Acc: 0.9838 | F1: 0.8931
+  Epoch time: 0:02:41
+
+  Running validation...
+  Val   Loss: 0.2231 | Acc: 0.9880 | F1: 0.9282
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_20.pt
+  ✔ Best model saved (val loss 0.2231)
+
+==================================================
+Epoch 21 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:08
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2282 | Acc: 0.9834 | F1: 0.8903
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2224 | Acc: 0.9887 | F1: 0.9322
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_21.pt
+  ✔ Best model saved (val loss 0.2224)
+
+==================================================
+Epoch 22 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:39
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:08
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:19
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:30
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:41
+  Train Loss: 0.2280 | Acc: 0.9835 | F1: 0.8910
+  Epoch time: 0:02:41
+
+  Running validation...
+  Val   Loss: 0.2241 | Acc: 0.9879 | F1: 0.9281
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_22.pt
+  No improvement (1/50)
+
+==================================================
+Epoch 23 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:26
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:37
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:28
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2273 | Acc: 0.9839 | F1: 0.8936
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2268 | Acc: 0.9871 | F1: 0.9240
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_23.pt
+  No improvement (2/50)
+
+==================================================
+Epoch 24 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2280 | Acc: 0.9837 | F1: 0.8923
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2212 | Acc: 0.9879 | F1: 0.9277
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_24.pt
+  ✔ Best model saved (val loss 0.2212)
+
+==================================================
+Epoch 25 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2273 | Acc: 0.9835 | F1: 0.8908
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2275 | Acc: 0.9860 | F1: 0.9178
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_25.pt
+  No improvement (1/50)
+
+==================================================
+Epoch 26 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2253 | Acc: 0.9851 | F1: 0.9019
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2282 | Acc: 0.9852 | F1: 0.9138
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_26.pt
+  No improvement (2/50)
+
+==================================================
+Epoch 27 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:08
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2259 | Acc: 0.9852 | F1: 0.9026
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2248 | Acc: 0.9874 | F1: 0.9252
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_27.pt
+  No improvement (3/50)
+
+==================================================
+Epoch 28 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2265 | Acc: 0.9841 | F1: 0.8949
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2242 | Acc: 0.9889 | F1: 0.9336
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_28.pt
+  No improvement (4/50)
+
+==================================================
+Epoch 29 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2255 | Acc: 0.9851 | F1: 0.9019
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2266 | Acc: 0.9867 | F1: 0.9215
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_29.pt
+  No improvement (5/50)
+
+==================================================
+Epoch 30 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2265 | Acc: 0.9844 | F1: 0.8965
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2242 | Acc: 0.9879 | F1: 0.9281
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_30.pt
+  No improvement (6/50)
+
+==================================================
+Epoch 31 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:26
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:17
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2258 | Acc: 0.9848 | F1: 0.9000
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2284 | Acc: 0.9863 | F1: 0.9199
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_31.pt
+  No improvement (7/50)
+
+==================================================
+Epoch 32 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2262 | Acc: 0.9844 | F1: 0.8975
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2245 | Acc: 0.9872 | F1: 0.9240
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_32.pt
+  No improvement (8/50)
+
+==================================================
+Epoch 33 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2249 | Acc: 0.9853 | F1: 0.9036
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2226 | Acc: 0.9888 | F1: 0.9331
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_33.pt
+  No improvement (9/50)
+
+==================================================
+Epoch 34 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2242 | Acc: 0.9855 | F1: 0.9048
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2263 | Acc: 0.9870 | F1: 0.9234
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_34.pt
+  No improvement (10/50)
+
+==================================================
+Epoch 35 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2246 | Acc: 0.9854 | F1: 0.9036
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2249 | Acc: 0.9878 | F1: 0.9276
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_35.pt
+  No improvement (11/50)
+
+==================================================
+Epoch 36 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2246 | Acc: 0.9852 | F1: 0.9025
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2247 | Acc: 0.9883 | F1: 0.9301
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_36.pt
+  No improvement (12/50)
+
+==================================================
+Epoch 37 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2236 | Acc: 0.9864 | F1: 0.9107
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2282 | Acc: 0.9862 | F1: 0.9192
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_37.pt
+  No improvement (13/50)
+
+==================================================
+Epoch 38 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:26
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2244 | Acc: 0.9859 | F1: 0.9072
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2260 | Acc: 0.9875 | F1: 0.9259
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_38.pt
+  No improvement (14/50)
+
+==================================================
+Epoch 39 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2243 | Acc: 0.9857 | F1: 0.9064
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2268 | Acc: 0.9876 | F1: 0.9264
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_39.pt
+  No improvement (15/50)
+
+==================================================
+Epoch 40 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2232 | Acc: 0.9863 | F1: 0.9105
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2246 | Acc: 0.9876 | F1: 0.9264
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_40.pt
+  No improvement (16/50)
+
+==================================================
+Epoch 41 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2236 | Acc: 0.9860 | F1: 0.9083
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2243 | Acc: 0.9872 | F1: 0.9245
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_41.pt
+  No improvement (17/50)
+
+==================================================
+Epoch 42 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:32
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:01
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:12
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:41
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:52
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:21
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2237 | Acc: 0.9857 | F1: 0.9066
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2270 | Acc: 0.9866 | F1: 0.9214
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_42.pt
+  No improvement (18/50)
+
+==================================================
+Epoch 43 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2234 | Acc: 0.9863 | F1: 0.9100
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2257 | Acc: 0.9872 | F1: 0.9244
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_43.pt
+  No improvement (19/50)
+
+==================================================
+Epoch 44 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2238 | Acc: 0.9863 | F1: 0.9099
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2266 | Acc: 0.9872 | F1: 0.9247
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_44.pt
+  No improvement (20/50)
+
+==================================================
+Epoch 45 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:06
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:46
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:57
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2229 | Acc: 0.9867 | F1: 0.9124
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2267 | Acc: 0.9868 | F1: 0.9224
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_45.pt
+  No improvement (21/50)
+
+==================================================
+Epoch 46 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:15
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:44
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:55
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:24
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:35
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:42
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:53
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:04
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:11
+  Batch 1,480 of 1,761. Elapsed: 0:02:15
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:22
+  Batch 1,600 of 1,761. Elapsed: 0:02:26
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:33
+  Batch 1,720 of 1,761. Elapsed: 0:02:37
+  Batch 1,760 of 1,761. Elapsed: 0:02:40
+  Train Loss: 0.2229 | Acc: 0.9867 | F1: 0.9127
+  Epoch time: 0:02:40
+
+  Running validation...
+  Val   Loss: 0.2259 | Acc: 0.9871 | F1: 0.9241
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_46.pt
+  No improvement (22/50)
+
+==================================================
+Epoch 47 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:33
+  Batch   400 of 1,761. Elapsed: 0:00:36
+  Batch   440 of 1,761. Elapsed: 0:00:40
+  Batch   480 of 1,761. Elapsed: 0:00:43
+  Batch   520 of 1,761. Elapsed: 0:00:47
+  Batch   560 of 1,761. Elapsed: 0:00:51
+  Batch   600 of 1,761. Elapsed: 0:00:54
+  Batch   640 of 1,761. Elapsed: 0:00:58
+  Batch   680 of 1,761. Elapsed: 0:01:02
+  Batch   720 of 1,761. Elapsed: 0:01:05
+  Batch   760 of 1,761. Elapsed: 0:01:09
+  Batch   800 of 1,761. Elapsed: 0:01:13
+  Batch   840 of 1,761. Elapsed: 0:01:16
+  Batch   880 of 1,761. Elapsed: 0:01:20
+  Batch   920 of 1,761. Elapsed: 0:01:23
+  Batch   960 of 1,761. Elapsed: 0:01:27
+  Batch 1,000 of 1,761. Elapsed: 0:01:31
+  Batch 1,040 of 1,761. Elapsed: 0:01:34
+  Batch 1,080 of 1,761. Elapsed: 0:01:38
+  Batch 1,120 of 1,761. Elapsed: 0:01:41
+  Batch 1,160 of 1,761. Elapsed: 0:01:45
+  Batch 1,200 of 1,761. Elapsed: 0:01:49
+  Batch 1,240 of 1,761. Elapsed: 0:01:52
+  Batch 1,280 of 1,761. Elapsed: 0:01:56
+  Batch 1,320 of 1,761. Elapsed: 0:02:00
+  Batch 1,360 of 1,761. Elapsed: 0:02:03
+  Batch 1,400 of 1,761. Elapsed: 0:02:07
+  Batch 1,440 of 1,761. Elapsed: 0:02:10
+  Batch 1,480 of 1,761. Elapsed: 0:02:14
+  Batch 1,520 of 1,761. Elapsed: 0:02:18
+  Batch 1,560 of 1,761. Elapsed: 0:02:21
+  Batch 1,600 of 1,761. Elapsed: 0:02:25
+  Batch 1,640 of 1,761. Elapsed: 0:02:29
+  Batch 1,680 of 1,761. Elapsed: 0:02:32
+  Batch 1,720 of 1,761. Elapsed: 0:02:36
+  Batch 1,760 of 1,761. Elapsed: 0:02:39
+  Train Loss: 0.2225 | Acc: 0.9867 | F1: 0.9128
+  Epoch time: 0:02:39
+
+  Running validation...
+  Val   Loss: 0.2266 | Acc: 0.9869 | F1: 0.9227
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_47.pt
+  No improvement (23/50)
+
+==================================================
+Epoch 48 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:04
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:11
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:18
+  Batch   240 of 1,761. Elapsed: 0:00:22
+  Batch   280 of 1,761. Elapsed: 0:00:25
+  Batch   320 of 1,761. Elapsed: 0:00:29
+  Batch   360 of 1,761. Elapsed: 0:00:32
+  Batch   400 of 1,761. Elapsed: 0:00:35
+  Batch   440 of 1,761. Elapsed: 0:00:39
+  Batch   480 of 1,761. Elapsed: 0:00:42
+  Batch   520 of 1,761. Elapsed: 0:00:46
+  Batch   560 of 1,761. Elapsed: 0:00:49
+  Batch   600 of 1,761. Elapsed: 0:00:53
+  Batch   640 of 1,761. Elapsed: 0:00:56
+  Batch   680 of 1,761. Elapsed: 0:01:00
+  Batch   720 of 1,761. Elapsed: 0:01:03
+  Batch   760 of 1,761. Elapsed: 0:01:07
+  Batch   800 of 1,761. Elapsed: 0:01:10
+  Batch   840 of 1,761. Elapsed: 0:01:14
+  Batch   880 of 1,761. Elapsed: 0:01:17
+  Batch   920 of 1,761. Elapsed: 0:01:21
+  Batch   960 of 1,761. Elapsed: 0:01:24
+  Batch 1,000 of 1,761. Elapsed: 0:01:28
+  Batch 1,040 of 1,761. Elapsed: 0:01:31
+  Batch 1,080 of 1,761. Elapsed: 0:01:35
+  Batch 1,120 of 1,761. Elapsed: 0:01:38
+  Batch 1,160 of 1,761. Elapsed: 0:01:42
+  Batch 1,200 of 1,761. Elapsed: 0:01:45
+  Batch 1,240 of 1,761. Elapsed: 0:01:49
+  Batch 1,280 of 1,761. Elapsed: 0:01:52
+  Batch 1,320 of 1,761. Elapsed: 0:01:56
+  Batch 1,360 of 1,761. Elapsed: 0:01:59
+  Batch 1,400 of 1,761. Elapsed: 0:02:03
+  Batch 1,440 of 1,761. Elapsed: 0:02:06
+  Batch 1,480 of 1,761. Elapsed: 0:02:10
+  Batch 1,520 of 1,761. Elapsed: 0:02:13
+  Batch 1,560 of 1,761. Elapsed: 0:02:17
+  Batch 1,600 of 1,761. Elapsed: 0:02:20
+  Batch 1,640 of 1,761. Elapsed: 0:02:24
+  Batch 1,680 of 1,761. Elapsed: 0:02:27
+  Batch 1,720 of 1,761. Elapsed: 0:02:31
+  Batch 1,760 of 1,761. Elapsed: 0:02:34
+  Train Loss: 0.2231 | Acc: 0.9862 | F1: 0.9097
+  Epoch time: 0:02:34
+
+  Running validation...
+  Val   Loss: 0.2265 | Acc: 0.9867 | F1: 0.9218
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_48.pt
+  No improvement (24/50)
+
+==================================================
+Epoch 49 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:03
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:10
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:17
+  Batch   240 of 1,761. Elapsed: 0:00:21
+  Batch   280 of 1,761. Elapsed: 0:00:24
+  Batch   320 of 1,761. Elapsed: 0:00:28
+  Batch   360 of 1,761. Elapsed: 0:00:31
+  Batch   400 of 1,761. Elapsed: 0:00:35
+  Batch   440 of 1,761. Elapsed: 0:00:38
+  Batch   480 of 1,761. Elapsed: 0:00:42
+  Batch   520 of 1,761. Elapsed: 0:00:45
+  Batch   560 of 1,761. Elapsed: 0:00:49
+  Batch   600 of 1,761. Elapsed: 0:00:52
+  Batch   640 of 1,761. Elapsed: 0:00:56
+  Batch   680 of 1,761. Elapsed: 0:00:59
+  Batch   720 of 1,761. Elapsed: 0:01:03
+  Batch   760 of 1,761. Elapsed: 0:01:06
+  Batch   800 of 1,761. Elapsed: 0:01:10
+  Batch   840 of 1,761. Elapsed: 0:01:13
+  Batch   880 of 1,761. Elapsed: 0:01:17
+  Batch   920 of 1,761. Elapsed: 0:01:20
+  Batch   960 of 1,761. Elapsed: 0:01:24
+  Batch 1,000 of 1,761. Elapsed: 0:01:27
+  Batch 1,040 of 1,761. Elapsed: 0:01:31
+  Batch 1,080 of 1,761. Elapsed: 0:01:34
+  Batch 1,120 of 1,761. Elapsed: 0:01:38
+  Batch 1,160 of 1,761. Elapsed: 0:01:41
+  Batch 1,200 of 1,761. Elapsed: 0:01:45
+  Batch 1,240 of 1,761. Elapsed: 0:01:48
+  Batch 1,280 of 1,761. Elapsed: 0:01:52
+  Batch 1,320 of 1,761. Elapsed: 0:01:55
+  Batch 1,360 of 1,761. Elapsed: 0:01:59
+  Batch 1,400 of 1,761. Elapsed: 0:02:02
+  Batch 1,440 of 1,761. Elapsed: 0:02:06
+  Batch 1,480 of 1,761. Elapsed: 0:02:09
+  Batch 1,520 of 1,761. Elapsed: 0:02:13
+  Batch 1,560 of 1,761. Elapsed: 0:02:16
+  Batch 1,600 of 1,761. Elapsed: 0:02:20
+  Batch 1,640 of 1,761. Elapsed: 0:02:23
+  Batch 1,680 of 1,761. Elapsed: 0:02:27
+  Batch 1,720 of 1,761. Elapsed: 0:02:30
+  Batch 1,760 of 1,761. Elapsed: 0:02:34
+  Train Loss: 0.2229 | Acc: 0.9865 | F1: 0.9117
+  Epoch time: 0:02:34
+
+  Running validation...
+  Val   Loss: 0.2262 | Acc: 0.9868 | F1: 0.9222
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_49.pt
+  No improvement (25/50)
+
+==================================================
+Epoch 50 / 50
+==================================================
+  Batch    40 of 1,761. Elapsed: 0:00:03
+  Batch    80 of 1,761. Elapsed: 0:00:07
+  Batch   120 of 1,761. Elapsed: 0:00:10
+  Batch   160 of 1,761. Elapsed: 0:00:14
+  Batch   200 of 1,761. Elapsed: 0:00:17
+  Batch   240 of 1,761. Elapsed: 0:00:21
+  Batch   280 of 1,761. Elapsed: 0:00:24
+  Batch   320 of 1,761. Elapsed: 0:00:28
+  Batch   360 of 1,761. Elapsed: 0:00:31
+  Batch   400 of 1,761. Elapsed: 0:00:35
+  Batch   440 of 1,761. Elapsed: 0:00:38
+  Batch   480 of 1,761. Elapsed: 0:00:42
+  Batch   520 of 1,761. Elapsed: 0:00:45
+  Batch   560 of 1,761. Elapsed: 0:00:49
+  Batch   600 of 1,761. Elapsed: 0:00:52
+  Batch   640 of 1,761. Elapsed: 0:00:56
+  Batch   680 of 1,761. Elapsed: 0:00:59
+  Batch   720 of 1,761. Elapsed: 0:01:03
+  Batch   760 of 1,761. Elapsed: 0:01:06
+  Batch   800 of 1,761. Elapsed: 0:01:10
+  Batch   840 of 1,761. Elapsed: 0:01:13
+  Batch   880 of 1,761. Elapsed: 0:01:17
+  Batch   920 of 1,761. Elapsed: 0:01:20
+  Batch   960 of 1,761. Elapsed: 0:01:24
+  Batch 1,000 of 1,761. Elapsed: 0:01:27
+  Batch 1,040 of 1,761. Elapsed: 0:01:31
+  Batch 1,080 of 1,761. Elapsed: 0:01:34
+  Batch 1,120 of 1,761. Elapsed: 0:01:38
+  Batch 1,160 of 1,761. Elapsed: 0:01:41
+  Batch 1,200 of 1,761. Elapsed: 0:01:45
+  Batch 1,240 of 1,761. Elapsed: 0:01:48
+  Batch 1,280 of 1,761. Elapsed: 0:01:52
+  Batch 1,320 of 1,761. Elapsed: 0:01:55
+  Batch 1,360 of 1,761. Elapsed: 0:01:59
+  Batch 1,400 of 1,761. Elapsed: 0:02:02
+  Batch 1,440 of 1,761. Elapsed: 0:02:06
+  Batch 1,480 of 1,761. Elapsed: 0:02:09
+  Batch 1,520 of 1,761. Elapsed: 0:02:13
+  Batch 1,560 of 1,761. Elapsed: 0:02:16
+  Batch 1,600 of 1,761. Elapsed: 0:02:20
+  Batch 1,640 of 1,761. Elapsed: 0:02:23
+  Batch 1,680 of 1,761. Elapsed: 0:02:27
+  Batch 1,720 of 1,761. Elapsed: 0:02:30
+  Batch 1,760 of 1,761. Elapsed: 0:02:34
+  Train Loss: 0.2237 | Acc: 0.9860 | F1: 0.9086
+  Epoch time: 0:02:34
+
+  Running validation...
+  Val   Loss: 0.2260 | Acc: 0.9868 | F1: 0.9224
+  Checkpoint saved: ./checkpoints/checkpoint_epoch_50.pt
+  No improvement (26/50)
+
+Training complete. Best epoch: 24 (val loss 0.2212)
+Saved: ./model_save/loss_curve.png
+Saved: ./model_save/accuracy_curve.png
+Saved: ./model_save/f1_curve.png
+The best threshold based on validation data is: 0.7971
+
+Loading best model from ./model_best2/...
+Predicting on 18,934 test samples...
+
+========== Test Set Metrics ==========
+ROC AUC:   0.9980
+Precision: 0.9719
+Recall:    0.9422
+F1 Score:  0.9568
+======================================
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   Non-toxic       1.00      1.00      1.00     17429
+       Toxic       0.97      0.94      0.96      1505
+
+    accuracy                           0.99     18934
+   macro avg       0.98      0.97      0.98     18934
+weighted avg       0.99      0.99      0.99     18934
+
+Saving final model to ./model_save/
+Generating embeddings for 94,075 comments...
+    2,000 of  94,075. Elapsed: 0:00:29. Remaining: 0:21:53
+    4,000 of  94,075. Elapsed: 0:00:57. Remaining: 0:21:31
+    6,000 of  94,075. Elapsed: 0:01:26. Remaining: 0:21:01
+    8,000 of  94,075. Elapsed: 0:01:54. Remaining: 0:20:24
+   10,000 of  94,075. Elapsed: 0:02:22. Remaining: 0:19:51
+   12,000 of  94,075. Elapsed: 0:02:50. Remaining: 0:19:20
+   14,000 of  94,075. Elapsed: 0:03:17. Remaining: 0:18:49
+   16,000 of  94,075. Elapsed: 0:03:46. Remaining: 0:18:21
+   18,000 of  94,075. Elapsed: 0:04:14. Remaining: 0:17:53
+   20,000 of  94,075. Elapsed: 0:04:42. Remaining: 0:17:25
+   22,000 of  94,075. Elapsed: 0:05:10. Remaining: 0:16:57
+   24,000 of  94,075. Elapsed: 0:05:38. Remaining: 0:16:28
+   26,000 of  94,075. Elapsed: 0:06:06. Remaining: 0:15:59
+   28,000 of  94,075. Elapsed: 0:06:35. Remaining: 0:15:31
+   30,000 of  94,075. Elapsed: 0:07:03. Remaining: 0:15:03
+   32,000 of  94,075. Elapsed: 0:07:31. Remaining: 0:14:36
+   34,000 of  94,075. Elapsed: 0:07:59. Remaining: 0:14:07
+   36,000 of  94,075. Elapsed: 0:08:27. Remaining: 0:13:38
+   38,000 of  94,075. Elapsed: 0:08:55. Remaining: 0:13:09
+   40,000 of  94,075. Elapsed: 0:09:23. Remaining: 0:12:41
+   42,000 of  94,075. Elapsed: 0:09:51. Remaining: 0:12:13
+   44,000 of  94,075. Elapsed: 0:10:19. Remaining: 0:11:45
+   46,000 of  94,075. Elapsed: 0:10:47. Remaining: 0:11:16
+   48,000 of  94,075. Elapsed: 0:11:15. Remaining: 0:10:48
+   50,000 of  94,075. Elapsed: 0:11:43. Remaining: 0:10:20
+   52,000 of  94,075. Elapsed: 0:12:11. Remaining: 0:09:52
+   54,000 of  94,075. Elapsed: 0:12:39. Remaining: 0:09:23
+   56,000 of  94,075. Elapsed: 0:13:07. Remaining: 0:08:55
+   58,000 of  94,075. Elapsed: 0:13:35. Remaining: 0:08:27
+   60,000 of  94,075. Elapsed: 0:14:03. Remaining: 0:07:59
+   62,000 of  94,075. Elapsed: 0:14:31. Remaining: 0:07:31
+   64,000 of  94,075. Elapsed: 0:14:59. Remaining: 0:07:02
+   66,000 of  94,075. Elapsed: 0:15:27. Remaining: 0:06:34
+   68,000 of  94,075. Elapsed: 0:15:55. Remaining: 0:06:06
+   70,000 of  94,075. Elapsed: 0:16:23. Remaining: 0:05:38
+   72,000 of  94,075. Elapsed: 0:16:51. Remaining: 0:05:10
+   74,000 of  94,075. Elapsed: 0:17:19. Remaining: 0:04:42
+   76,000 of  94,075. Elapsed: 0:17:47. Remaining: 0:04:14
+   78,000 of  94,075. Elapsed: 0:18:15. Remaining: 0:03:46
+   80,000 of  94,075. Elapsed: 0:18:43. Remaining: 0:03:18
+   82,000 of  94,075. Elapsed: 0:19:11. Remaining: 0:02:49
+   84,000 of  94,075. Elapsed: 0:19:39. Remaining: 0:02:21
+   86,000 of  94,075. Elapsed: 0:20:07. Remaining: 0:01:53
+   88,000 of  94,075. Elapsed: 0:20:35. Remaining: 0:01:25
+   90,000 of  94,075. Elapsed: 0:21:03. Remaining: 0:00:57
+   92,000 of  94,075. Elapsed: 0:21:30. Remaining: 0:00:29
+   94,000 of  94,075. Elapsed: 0:21:58. Remaining: 0:00:01
+Embeddings shape: (94075, 768)
+Saved: ./model_save/embeddings.npy
+GPUs available: 1
+Index built in 1345.61s
+
+==== Top 5 Similar Comments ====
+Comment #32,139 | L2 Distance: 10.91
+"This page needs to be expand."
+
+Comment #14,838 | L2 Distance: 12.83
+"This article was created on September 17, 1006.  Please ADD TO IT if possible."
+
+Comment #72,423 | L2 Distance: 13.32
+"The external links in this page is very less(  )"
+
+Comment #81,314 | L2 Distance: 13.48
+"please add more information on this topic."
+
+Comment #30,093 | L2 Distance: 13.49
+"== accident ==  This article should say more about the accident."
+
