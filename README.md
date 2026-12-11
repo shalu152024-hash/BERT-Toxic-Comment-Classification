@@ -25,3 +25,27 @@ This project classifies Wikipedia comments as Toxic or Non-Toxic using BERT mode
 ## Author
 Shalini Kumari - M.Sc Computer Science
 GitHub: github.com/shalu152024-hash
+
+
+## Results with Proof
+
+### Accuracy Curve
+![Accuracy](Results/accuracy_curve.png)
+
+### F1 Curve
+![F1 Curve](Results/f1_curve.png)
+
+### Loss Curve
+![Loss Curve](Results/loss_curve.png)
+
+### Metrics + Confusion Matrix
+![Metrics](Results/metrics_plot.png)
+
+### Precision Recall Curve
+![PR Curve](Results/precision_recall_curve.png)
+
+### F1 vs Threshold
+![F1 Threshold](Results/f1_threshold_curve.png)
+
+### Precision Recall vs Threshold
+![PR Threshold](Results/precision_recall_threshold_curve.png)
